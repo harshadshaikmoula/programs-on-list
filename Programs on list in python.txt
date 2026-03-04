@@ -1,0 +1,1088 @@
+								Programs on list in python
+					----------------------------------------------------------------------------
+
+1.program to print list of elements one by one.
+Input:[10,20,30,40,50]
+Output:10
+               20
+               30
+               40
+               50
+
+Source Code
+============='
+l=list(map(int,input().split()))
+for i in l:
+   print(i)
+
+========================================================================================
+2.program to print the sum of all the elements of list.
+   Input:  [10,20,30,40,50]
+   Output: 150
+
+Source Code
+=============
+l=list(map(int,input().split()))
+sum=0
+for i in l:
+   sum+=i
+print(sum)
+
+========================================================================================
+3.program to print odd index value of list.
+ Input:  [10,20,30,40,50]
+ Output: 10 30 50
+
+Source Code
+============
+l=list(map(int,input().split()))
+for i in range(0,len(l)):
+   if i%2==0:
+      print(l[i],end=' ')
+
+========================================================================================
+4.program  to print the sum of odd index values of list.
+  Input:[10,20,30,40,50]
+ Output:60
+
+Source Code
+============
+l=list(map(int,input().split()))
+sum=0
+for i in range(0,len(l)):
+   if i%2!=0:
+      sum+=l[i]
+print(sum)
+
+==========================================================================================
+5.program to print sum of even of index values of list.
+ Input:[10,20,30,40,50]
+Output:90
+
+Source Code
+============
+l=list(map(int,input().split()))
+sum=0
+for i in range(0,len(l)):
+   if i%2==0:
+      sum+=l[i]
+print(sum)
+
+==========================================================================================
+6.program to print the list in reverse order.
+  Input:[10,20,30,40,50]
+ Output:[50,40,30,20,10]
+
+Source Code
+============
+l=list(map(int,input().split()))
+print(*l[::-1])
+
+==========================================================================================
+7.program to print the reverse of individual elements of list.
+ Input:[23,45,56,67]
+ Output:[32,54,65,76]
+
+Source Code
+============
+l=list(map(int,input().split()))
+for i in l:
+   print(str(i)[::-1],end=' ')
+   
+==========================================================================================
+8.program to print the output as follow
+Input : [123,45,87,23,98,67]
+Output: 33
+Explanation: sum of last of each element in the list.
+
+Source Code
+============
+l=list(map(int,input().split()))
+sum=0
+for i in l:
+   sum+=int(str(i)[-1])
+print(sum)
+   
+==========================================================================================
+9.program to print the output as follow.
+ Input: [123,45,87,23,98,67]
+ Output : 30
+Explanation: sum of  first digit of each element in list
+
+Source Code
+============
+l=list(map(int,input().split()))
+sum=0
+for i in l:
+   sum+=int(str(i)[0])
+print(sum)
+   
+==========================================================================================
+10. program to print the output as follow
+  Input: [474,43583,289]  
+  Output: 22
+Explanation: sum of length//2 digit of each element in list
+
+Source Code
+============
+
+11.program to print the output as follows.
+ Input: [123,45,87,23,98,66]
+ Output : 23
+Explanation: reverse the sum of last digit of each element.
+
+Source Code
+============
+l=list(map(int,input().split()))
+sum=0
+for i in l:
+   sum=sum+int(str(i)[-1])
+print(str(sum)[::-1])
+
+===========================================================================================
+12.program to print only  prime numbers in the list
+ input:[1,2,3,4,5,6,7]
+ output:[2,3,5,7]
+
+Source Code
+============
+
+def prime(n):
+   if n<2:
+      return 0
+   for i in range(2,n):
+      if n%i==0:
+         return 0
+   return 1
+l=list(map(int,input().split()))
+for i in l:
+   if prime(i)==1:
+      print(i,end=' ')
+
+=========================================================================================
+13. program to print only not   prime numbers in the list
+ input:[1,2,3,4,5,6,7]
+ output:[1,4,6]
+
+Source Code
+============
+
+def prime(n):
+   if n<2:
+      return 0
+   for i in range(2,n):
+      if n%i==0:
+         return 0
+   return 1
+l=list(map(int,input().split()))
+for i in l:
+   if prime(i)==0:
+      print(i,end=' ')
+
+===========================================================================================
+14.program to print the count of prime numbers in list.
+input:[1,2,3,4,5,6,7]
+ output:4
+
+Source Code
+============
+
+def prime(n):
+   if n<2:
+      return 0
+   for i in range(2,n):
+      if n%i==0:
+         return 0
+   return 1
+l=list(map(int,input().split()))
+c=0
+for i in l:
+   if prime(i)==1:
+      c+=1
+print(c)
+
+============================================================================================
+15. program to print the count of prime numbers in list.
+input:[1,2,3,4,5,6,7]
+ output:3
+
+Source Code
+============
+
+def prime(n):
+   if n<2:
+      return 0
+   for i in range(2,n):
+      if n%i==0:
+         return 0
+   return 1
+l=list(map(int,input().split()))
+c=0
+for i in l:
+   if prime(i)==0:
+      c+=1
+print(c)
+
+============================================================================================
+16.program to print the sum of prime numbers in list
+input:[1,2,3,4,5,6,7]
+output:17
+
+Source Code
+============
+
+def prime(n):
+   if n<2:
+      return 0
+   for i in range(2,n):
+      if n%i==0:
+         return 0
+   return 1
+l=list(map(int,input().split()))
+sum=0
+for i in l:
+   if prime(i)==1:
+      sum+=i
+print(sum)
+
+=============================================================================================
+17. program to print the sum of non  prime numbers in list
+input:[1,2,3,4,5,6,7]
+output:11
+
+Source Code
+============
+
+def prime(n):
+   if n<2:
+      return 0
+   for i in range(2,n):
+      if n%i==0:
+         return 0
+   return 1
+l=list(map(int,input().split()))
+sum=0
+for i in l:
+   if prime(i)==0:
+      sum+=i
+print(sum)
+
+==============================================================================================
+18. program to print the  prime numbers  from the list in ascending order 
+input:[1,2,3,4,9,11,6,7]
+output:[2,3,7,11]
+
+Source Code
+============
+
+def prime(n):
+   if n<2:
+      return 0
+   for i in range(2,n):
+      if n%i==0:
+         return 0
+   return 1
+l=list(map(int,input().split()))
+l1=[]
+for i in l:
+   if prime(i)==1:
+      l1.append(i)
+print(*sorted(l1))
+
+================================================================================================
+19.program to print the prime numbers from the list in  decending order
+input:[1,2,3,4,9,11,6,7]
+output:[11,7,3,2]
+
+Source Code
+============
+
+def prime(n):
+   if n<2:
+      return 0
+   for i in range(2,n):
+      if n%i==0:
+         return 0
+   return 1
+l=list(map(int,input().split()))
+l1=[]
+for i in l:
+   if prime(i)==1:
+      l1.append(i)
+print(*sorted(l1)[::-1])
+
+================================================================================================
+20.program to print the maximum element in the list.
+input:[1,2,3,4,9,11,6,7]
+output:11
+
+Source Code
+============
+
+l=list(map(int,input().split()))
+max=l[0]
+for i in l:
+   if i>max:
+      max=i
+print(max)
+      
+=================================================================================================
+21. .program to print the minimum element in the list.
+input:[1,2,3,4,9,11,6,7]
+output:2
+
+Source Code
+============
+
+l=list(map(int,input().split()))
+max=l[0]
+for i in l:
+   if i<max:
+      max=i
+print(max)
+      
+==================================================================================================
+22.program to print the occurance of each and every element in the list.
+Input:[10,20,30,40,20,30,50,40,30]
+Output: 10-1
+               20-2
+               30-3
+               40-2
+               50-1
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+for i in l2:
+   if i in l:
+      c=l.count(i)
+      print(i,'-',c)
+      
+==================================================================================================
+23.program to print the  maximum occurred element in the list.
+Input: [10,20,30,40,20,30,50,40,30]
+Output: 30
+
+Source Code
+=============
+l=list(map(int,input().split()))
+l2=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+max=-1
+for i in l2:
+   if l.count(i)>max:
+      max=l.count(i)
+      ele=i
+print(ele)
+      
+================================================================================================
+24.program to print the  maximum occurrence  in the list.
+Input: [10,20,30,40,20,30,50,40,30]
+Output: 3
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+max=-1
+for i in l2:
+   if l.count(i)>max:
+      max=l.count(i)
+      ele=i
+print(max)
+      
+=================================================================================================
+25.program to print the minimum occurred element in the list.
+Input: [10,20,30,40,20,30,50,40,10]
+Output: 50
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+min=9999
+for i in l2:
+   if l.count(i)<min:
+      min=l.count(i)
+      ele=i
+print(ele)
+      
+==================================================================================================
+26.program to print the  minimum occurrence in the list.
+Input: [10,20,30,40,20,30,50,40,30]
+Output: 1
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+min=9999
+for i in l2:
+   if l.count(i)<min:
+      min=l.count(i)
+      ele=i
+print(min)
+      
+=================================================================================================
+27.program to print the distinct elements in the list.
+Input: [10,20,30,40,20,30,50,40,30]
+Output: [10,20,30,40,50]
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+print(l2)
+
+==================================================================================================
+28. program to print the count of distinct elements in the list.
+Input: [10,20,30,40,20,30,50,40,30]
+Output: 5
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+c=0
+for i in l:
+   if i not in l2:
+      l2.append(i)
+for i in l2:
+   c+=1
+print(c)
+
+==================================================================================================
+29. program to print the repeated elements in the list.
+Input: [10,20,30,40,20,30,50,40,30]
+Output: [20,30,40]
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+c=0
+for i in l:
+   if i not in l2:
+      l2.append(i)
+for i in l2:
+   if l.count(i)>=2:
+      print(i,end=' ')
+
+====================================================================================================
+30. program to print the non repeated/unique elements in the list.
+Input: [10,20,30,40,20,30,50,40,30]
+Output: [10,50]
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+c=0
+for i in l:
+   if i not in l2:
+      l2.append(i)
+for i in l2:
+   if l.count(i)< 2:
+      print(i,end=' ')
+
+=====================================================================================================
+31. program to print the count of repeated elements in the list.
+Input: [10,20,30,40,20,30,50,40,30]
+Output: 3
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+c=0
+for i in l:
+   if i not in l2:
+      l2.append(i)
+for i in l2:
+   if l.count(i)>= 2:
+      c+=1
+print(c)
+
+======================================================================================================
+32. program to print the count of non repeated /unique elements in the list.
+Input: [10,20,30,40,20,30,50,40,30]
+Output: 2
+
+Source code
+===========
+l=list(map(int,input().split()))
+l2=[]
+c=0
+for i in l:
+   if i not in l2:
+      l2.append(i)
+for i in l2:
+   if l.count(i)< 2:
+      c+=1
+print(c)
+
+============================================================================================
+33. program to print the distinct elements from the  list in ascending order.
+Input: [10,20,30,40,60,50,20,30,50,40,30]
+Output: [10,20,30,40,50,60]
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+print(*sorted(l2))
+
+=============================================================================================
+34. program to print the distinct elements from the  list in decending  order.
+Input: [10,20,30,40,60,50,20,30,50,40,30]
+Output: [60,50,40,30,20,10]
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+print(*sorted(l2)[::-1])
+
+============================================================================================
+35. program to print the repeated elements from the  list in ascending order.
+Input: [10,20,30,40,60,50,20,30,50,40,30]
+Output: [20,30,40,50]
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+rel=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+for i in l2:
+   if l.count(i)>=2:
+      rel.append(i)
+print(*rel)
+      
+=============================================================================================
+36. program to print the not repeated elements from the  list in ascending order.
+Input: [10,20,30,40,60,50,20,30,50,40,30]
+Output: [10,60]
+
+source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+rel=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+for i in l2:
+   if l.count(i)< 2:
+      rel.append(i)
+print(*rel)
+      
+==============================================================================================
+37. program to print all the elements that are occurred maximum in the list.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: [5,1]
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+for i in l:
+    if i not in l2:
+        l2.append(i)
+max=-1
+for i in l2:
+    current=l.count(i)
+    if current > max:
+        max=current
+        rel=[i]
+    elif current== max:
+        rel.append(i)
+print(*rel)
+
+=============================================================================================
+38. program to print all the elements that are occurred minimum in the list.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: [4,9,20,30]
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+for i in l:
+    if i not in l2:
+        l2.append(i)
+min=99999
+for i in l2:
+    current=l.count(i)
+    if current < min:
+        min=current
+        rel=[i]
+    elif current== min:
+        rel.append(i)
+print(*rel)
+
+      
+===============================================================================================
+39. program to print the count of maximum occurred elements in the list.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: 2
+
+Source code
+=============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+max=-1
+for i in l2:
+    current=l.count(i)
+    if current > max:
+        max=current
+        rel=[i]
+    elif current== max:
+        rel.append(i)
+for i in rel:
+   c+=1
+print(c)
+
+==============================================================================================
+40. program to print the count of maximum occured elements in the list.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: 4
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+min=9999
+for i in l2:
+    current=l.count(i)
+    if current < min:
+        min=current
+        rel=[i]
+    elif current== min:
+        rel.append(i)
+for i in rel:
+   c+=1
+print(c)
+
+==============================================================================================
+41. program to print  the maximum element in maximum occurred elements in the list.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: 5
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+max=-1
+for i in l2:
+    current=l.count(i)
+    if current > max:
+        max=current
+        rel=[i]
+    elif current== max:
+        rel.append(i)
+print(sorted(rel)[-1])
+
+================================================================================================
+42. program to print  the maximum element in minimum occurred elements in the list.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: 30
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+min=9999
+for i in l2:
+    current=l.count(i)
+    if current < min:
+        min=current
+        rel=[i]
+    elif current== min:
+        rel.append(i)
+print(sorted(rel)[-1])
+
+==================================================================================================
+43. program to print  the minimum element in maximum occurred elements in the list.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: 1
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+max=-1
+for i in l2:
+    current=l.count(i)
+    if current > max:
+        max=current
+        rel=[i]
+    elif current== max:
+        rel.append(i)
+print(sorted(rel)[0])
+
+====================================================================================================
+44. program to print  the minimum element in minimum occurred elements in the list.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: 4
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+min=9999
+for i in l2:
+    current=l.count(i)
+    if current < min:
+        min=current
+        rel=[i]
+    elif current== min:
+        rel.append(i)
+print(sorted(rel)[0])
+
+====================================================================================================
+45. program to print  the maximum occurred elements from the  list in ascending order.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: [1,5]
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+max=-1
+for i in l2:
+    current=l.count(i)
+    if current > max:
+        max=current
+        rel=[i]
+    elif current== max:
+        rel.append(i)
+print(sorted(rel))
+
+======================================================================================================
+46. program to print  the maximum occurred elements from the  list in desending order.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: [5,1]
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+max=-1
+for i in l2:
+    current=l.count(i)
+    if current > max:
+        max=current
+        rel=[i]
+    elif current== max:
+        rel.append(i)
+print(sorted(rel)[::-1])
+
+==========================================================================================================
+47. program to print  the minimum occurred elements from the  list in ascending order.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: [4,9,20,30]
+
+Source Code
+=============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+min=9999
+for i in l2:
+    current=l.count(i)
+    if current < min:
+        min=current
+        rel=[i]
+    elif current== min:
+        rel.append(i)
+print(sorted(rel))
+
+=======================================================================================================
+48. program to print  the minimum occurred elements from the  list in desending  order.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: [30,20,9,4]
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+min=9999
+for i in l2:
+    current=l.count(i)
+    if current < min:
+        min=current
+        rel=[i]
+    elif current== min:
+        rel.append(i)
+print(sorted(rel)[::-1])
+
+======================================================================================================
+49. program to print  the sum of maximum occurred elements in the  list .
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: 6
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+max=-1
+for i in l2:
+    current=l.count(i)
+    if current > max:
+        max=current
+        rel=[i]
+    elif current== max:
+        rel.append(i)
+print(sum(rel))
+
+================================================================================================
+50. program to print  the sum of minimum occurred elements in the  list .
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: 63
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+min=9999
+for i in l2:
+    current=l.count(i)
+    if current < min:
+        min=current
+        rel=[i]
+    elif current== min:
+        rel.append(i)
+print(sum(rel))
+
+==============================================================================================
+51. program to print  the maximum occurred elements from the  list in reverse order.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: [5,1]
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+max=-1
+for i in l2:
+    current=l.count(i)
+    if current > max:
+        max=current
+        rel=[i]
+    elif current== max:
+        rel.append(i)
+print(rel[::-1])
+
+===============================================================================================
+52. program to print  the minimum occurred elements from the  list in reverse order.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: [30,20,9,4]
+
+Source Code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+min=9999
+for i in l2:
+    current=l.count(i)
+    if current < min:
+        min=current
+        rel=[i]
+    elif current== min:
+        rel.append(i)
+print(rel[::-1])
+
+================================================================================================
+53. program to print  the absolute difference between first and last element of maximum occurred elements in the list.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: 4
+Explanation: the maximum occurred elements list [5,1]
+                       First element:5
+                       Last element:1
+                       Absolute difference:4
+
+
+Source code
+============
+l=list(map(int, input().split()))
+l2 = []
+rel = []
+c=0
+for i in l:
+    if i not in l2:
+        l2.append(i)
+max=-1
+for i in l2:
+    current=l.count(i)
+    if current > max:
+        max=current
+        rel=[i]
+    elif current== max:
+        rel.append(i)
+print(abs(rel[0]-rel[-1]))
+
+===================================================================================================
+54. program to print  the absolute difference between first and last element of minimum occurred elements in the list.
+Input: [5,3,1,7,5,1,3,5,7,4,5,9,10,1,10,1,20,30]
+Output: 26  
+Explanation: the maximum occurred elements list [4,9,20,30]
+                       First element:4
+                       Last element:30
+                       Absolute difference:26
+
+
+Source Code
+============
+l=list(map(int,input().split()))
+l2=[]
+rel=[]
+for i in l:
+   if i not in l2:
+      l2.append(i)
+for i in l2:
+   if l.count(i)< 2:
+      rel.append(i)
+print(abs(rel[0]-rel[-1]))
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
